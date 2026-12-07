@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Clipboard Keeper
+Name[ar]=حافظة النصوص
+Comment=Clipboard history with instant paste
+Comment[ar]=سجل الحافظة مع لصق فوري
+Exec=python3 /home/radi/Projects/clipboard-keeper/run.py --hidden
+Icon=/home/radi/Projects/clipboard-keeper/data/icon.png
+Terminal=false
+Categories=Utility;
+StartupNotify=false
+X-GNOME-Autostart-enabled=true
